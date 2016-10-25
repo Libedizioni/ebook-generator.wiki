@@ -3,6 +3,6 @@
 * [Prerequisites](https://github.com/Libedizioni/ebook-generator/wiki/Prerequisites)
 * [Installation](https://github.com/Libedizioni/ebook-generator/wiki/Installation)
 * [Scaffold new ebook](https://github.com/Libedizioni/ebook-generator/wiki/Scaffold-new-ebook)
-* [Docx Formatting Shortcuts](https://github.com/Libedizioni/ebook-generator/wiki/Docx-Formatting-Shortcuts.md)
+* [Docx Formatting Shortcuts](https://github.com/Libedizioni/ebook-generator/wiki/Docx-Formatting-Shortcuts)
 * [Credits](https://github.com/Libedizioni/ebook-generator/wiki/Credits)
 * [Links](https://github.com/Libedizioni/ebook-generator/wiki/Links)
