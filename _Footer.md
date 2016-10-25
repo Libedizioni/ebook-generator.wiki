@@ -1,4 +1,4 @@
-_Libedizioni fa parte del **network**_ [**euskara.it**](http://www.euskara.it "Pagina principale network euskara.it") _la rete online promossa dall'Associazione Culturale Euskara_
+_Libedizioni fa parte del **network**_ [**euskara.it**,](http://www.euskara.it "Pagina principale network euskara.it") _la rete online promossa dall'Associazione Culturale Euskara_
 
 [Sito web ACE](http://www.euskara.it "Pagina principale network euskara.it") | [Libe Edizioni](http://www.libedizioni.it "Sito della casa editrice Libe") | [Hiztegia](http://www.euskara.it/hiztegia "Dizionario online Euskara - Italiano") | [Euskanta](https://euskanta.wordpress.com "Il progetto delle canzoni in Euskara")
 
