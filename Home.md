@@ -1,2 +1,5 @@
+[[images/banner-libe-400.jpg]]
+
 Welcome to the ebook-generator wiki!
-let's see if we can push...
+
+This Wiki will be soon available in **English** and in **Italian**
