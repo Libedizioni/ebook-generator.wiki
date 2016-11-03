@@ -1,4 +1,4 @@
-<img src="images/banner-libe-400.jpg" height="47" style="float:left; margin-right: 25px;">
+<img src="https://raw.githubusercontent.com/wiki/Libedizioni/ebook-generator/images/banner-libe-400.jpg" height="47" style="float:left; margin-right: 25px;">
 
 # Ebook Generator 0.1.1
 
