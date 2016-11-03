@@ -34,5 +34,4 @@ It is also equipped with a starter set of [**Pandoc**](http://pandoc.org/) templ
 ---
 
 <h6 style="text-align:center;">
-Made with :heart: by [Codice Ovvio](http://github.com/codiceovvio) for <img src="https://raw.githubusercontent.com/wiki/Libedizioni/ebook-generator/images/banner-libe-400.jpg" height="47"> edizioni
-</h6>
+Made with :heart: by [Codice Ovvio](https://github.com/codiceovvio) for Libe edizioni</h6> <img src="https://raw.githubusercontent.com/wiki/Libedizioni/ebook-generator/images/banner-libe-400.jpg" height="47">
