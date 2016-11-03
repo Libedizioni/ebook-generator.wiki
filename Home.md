@@ -1,6 +1,6 @@
-<img src="images/banner-libe-400.jpg" height="47" style="float:left; margin-right: 25px;">
+# Ebook Generator
 
-# Ebook Generator 0.1.1
+<img src="https://raw.githubusercontent.com/wiki/Libedizioni/ebook-generator/images/banner-libe-400.jpg" height="47" style="float:left; margin-right: 25px;">
 
 _**Ebook Generator is a simple starter workflow to edit and generate an ebook in different output formats, starting from a set of one or more .docx files.**_
 <br>
