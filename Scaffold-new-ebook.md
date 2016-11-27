@@ -24,3 +24,8 @@ grunt scaffold_new_ebook
 
 When you run this task, it will create a _**new-ebook-project**_ inside the _**ebook-generator**_ parent's folder, and will initialize a _**new bare git repository**_ in it, extracting the slugs and names from _book-config.json_.
 It will also reset the _Changelog_ and initialize a clean and minimal _Readme_ file containing the ebook title, author and a few other info taken also from  _book-config.json_
+This new repository is still missing all the assets required to correctly generate the ebook, so you need to add:
+- custom fonts used in the ebook
+- a `cover.jpg` file inside the `images` folder is required to add a book cover
+- all source docx. from which the ebook will be generated
+- any additional intro txt file, which will be processed and added to the title.yaml page - you can also use all the .docx formatting tags in this intro txt files
