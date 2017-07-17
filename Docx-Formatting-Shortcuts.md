@@ -25,20 +25,26 @@ Those _TAGS_ **can be chained** to apply different styles to a single document _
 
 2. **Sections and/or Divs :**
 
-    | .docx tag   |          formatting result                     |
-    | --------:   | ---------------------------------------------- |
-    | {+RIGHT+}   | start a right-aligned section / div            |
-    | {-RIGHT-}   | end a right-aligned section / div              |
-    | {+LEFT+}    | start a left-aligned section / div             |
-    | {-LEFT-}    | end a left-aligned section / div               |
-    | {+CENTER+}  | start a center-aligned section / div           |
-    | {-CENTER-}  | end a center-aligned section / div             |
-    | {+MIDDLE+}  | start a vertical-centered section / div        |
-    | {-MIDDLE-}  | end a vertical-centered section / div          |
-    | {+BLOCK+}   | start a section / div without page breaks      |
-    | {-BLOCK-}   | end a section / div without page breaks        |
-    | {+COMPACT+} | start a section / div with smaller line height |
-    | {-COMPACT-} | end a section / div with smaller line height   |
+    | .docx tag     |          formatting result                                  |
+    | --------:     | ----------------------------------------------------------- |
+    | {+RIGHT+}     | start a right-aligned section / div                         |
+    | {-RIGHT-}     | end a right-aligned section / div                           |
+    | {+LEFT+}      | start a left-aligned section / div                          |
+    | {-LEFT-}      | end a left-aligned section / div                            |
+    | {+CENTER+}    | start a center-aligned section / div                        |
+    | {-CENTER-}    | end a center-aligned section / div                          |
+    | {+MIDDLE+}    | start a vertical-centered section / div                     |
+    | {-MIDDLE-}    | end a vertical-centered section / div                       |
+    | {+BLOCK+}     | start a section / div without page breaks                   |
+    | {-BLOCK-}     | end a section / div without page breaks                     |
+    | {+MONO+}      | start a section / div with a monospace font                 |
+    | {-MONO-}      | end a section / div with a monospace font                   |
+    | {+CONDENSED+} | start a section / div with smaller font and line height     |
+    | {-CONDENSED-} | end a section / div with smaller font and line height       |
+    | {+COMPACT+}   | start a section / div with no margins between paragraphs    |
+    | {-COMPACT-}   | end a section / div with no margins between paragraphs      |
+    | {-DIALOGUE-}  | start a section / div with escaped list hyphens for dialogs |
+    | {-DIALOGUE-}  | end a section / div with escaped list hyphens for dialogs   |
 
 3. **Single Paragraphs :**
 
@@ -67,9 +73,24 @@ Those _TAGS_ **can be chained** to apply different styles to a single document _
 
 5. **Text dimensions for a single paragraph :**
 
-    | .docx tag  |              formatting result             |
-    | ---------: | ------------------------------------------ |
+    | .docx tag   |              formatting result             |
+    | ---------:  | ------------------------------------------ |
     | {:SMALLER:} | style a single paragraph with smaller text |
     | {:SMALL:}   | style a single paragraph with small text   |
     | {:BIG:}     | style a single paragraph with big text     |
     | {:BIGGER:}  | style a single paragraph with bigger text  |
+
+6. **Table and columns for a section :**
+
+    | .docx tag   |              formatting result                            |
+    | ---------:  | --------------------------------------------------------- |
+    | {+COLUMNS+} | start a section with columns using a table-cell 100% wide |
+    | {-COLUMNS-} | end a section with columns using a table-cell 100% wide   |
+    | {+2COL+}    | start a section split in two vertical columns             |
+    | {-2COL-}    | end a section split in two vertical columns               |
+    | {+3COL+}    | start a section split in three vertical columns           |
+    | {-3COL-}    | end a section split in three vertical columns             |
+    | {+4COL+}    | start a section split in four vertical columns            |
+    | {-4COL-}    | end a section split in four vertical columns              |
+    | {+LAST+}    | start a section with right padding reset to zero          |
+    | {-LAST-}    | end a section with right padding reset to zero            |
