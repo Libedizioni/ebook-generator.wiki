@@ -1,6 +1,5 @@
 * [Home](https://github.com/Libedizioni/ebook-generator/wiki)
 * [Getting Started](https://github.com/Libedizioni/ebook-generator/wiki/Getting-Started)
-* [Prerequisites](https://github.com/Libedizioni/ebook-generator/wiki/Prerequisites)
 * [Installation](https://github.com/Libedizioni/ebook-generator/wiki/Installation)
 * [Scaffold new ebook](https://github.com/Libedizioni/ebook-generator/wiki/Scaffold-new-ebook)
 * [Docx Formatting Shortcuts](https://github.com/Libedizioni/ebook-generator/wiki/Docx-Formatting-Shortcuts)

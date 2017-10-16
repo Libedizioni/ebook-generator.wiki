@@ -37,8 +37,8 @@ Those _TAGS_ **can be chained** to apply different styles to a single document _
     | {-MIDDLE-}    | end a vertical-centered section / div                       |
     | {+BLOCK+}     | start a section / div without page breaks                   |
     | {-BLOCK-}     | end a section / div without page breaks                     |
-    | {+MONO+}      | start a section / div with a monospace font                 |
-    | {-MONO-}      | end a section / div with a monospace font                   |
+    | {+MONOSPACE+} | start a section / div with a monospace font                 |
+    | {-MONOSPACE-} | end a section / div with a monospace font                   |
     | {+CONDENSED+} | start a section / div with smaller font and line height     |
     | {-CONDENSED-} | end a section / div with smaller font and line height       |
     | {+COMPACT+}   | start a section / div with no margins between paragraphs    |

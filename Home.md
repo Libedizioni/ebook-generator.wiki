@@ -15,7 +15,7 @@ It is also equipped with a starter set of [**Pandoc**](http://pandoc.org/) templ
     - Granular control of metadata
     - Book configuration json file
 - Automatic media and fonts parsing
-- Automagic new ebook scaffold
+- New ebook scaffold
 
 ### Output formats:
 
@@ -23,6 +23,7 @@ It is also equipped with a starter set of [**Pandoc**](http://pandoc.org/) templ
 - EPUB ( [v3.+](http://idpf.org/epub/301) )
 - HTML
 - PDF
+- MOBI
 
 #### The Wiki covers all needed details for the following topics:
 * [Getting Started](https://github.com/Libedizioni/ebook-generator/wiki/Getting-Started)
